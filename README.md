@@ -204,9 +204,6 @@ SYNC_DATABASE_URL=    # 同步数据库连接串
 
 景点数据表 `attractons` 需提前建好，可用 `backend/spider/` 下的脚本从高德 API 采集。
 
-## License
-
-MIT
 
 
 <img width="1823" height="870" alt="屏幕截图 2026-05-02 212805" src="https://github.com/user-attachments/assets/04cde253-62e2-4627-b962-0e3871b84a88" />
