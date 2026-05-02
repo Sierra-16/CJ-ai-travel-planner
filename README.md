@@ -2,6 +2,7 @@
 
 基于**多 Agent 协作**的智能旅行规划系统。三个独立 LLM Agent 分工协作——主规划师统筹全局、酒店专家筛选住宿、景点顾问推荐目的地，共同生成包含每日行程、天气预报、酒店推荐和景点图片的完整旅行计划。
 
+<img width="1408" height="768" alt="Gemini_Generated_Image_aw7ofxaw7ofxaw7o" src="https://github.com/user-attachments/assets/53bd883b-8eea-4c55-b035-a1faf77751d6" />
 ## 多 Agent 架构
 
 ```
@@ -206,3 +207,13 @@ SYNC_DATABASE_URL=    # 同步数据库连接串
 ## License
 
 MIT
+
+
+<img width="1823" height="870" alt="屏幕截图 2026-05-02 212805" src="https://github.com/user-attachments/assets/04cde253-62e2-4627-b962-0e3871b84a88" />
+
+<img width="1840" height="894" alt="屏幕截图 2026-05-02 212536" src="https://github.com/user-attachments/assets/9ae190a8-840b-45c8-bcf9-9966e44e26ca" />
+
+
+<img width="1864" height="901" alt="屏幕截图 2026-05-02 212521" src="https://github.com/user-attachments/assets/d8f791f4-67bd-4197-a3a5-6c37ec0419a6" />
+
+
